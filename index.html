@@ -18,7 +18,7 @@ h1{margin:0;font:400 22px 'Times New Roman',serif}.sub{font-size:11px;color:#BFB
 .x{float:right;font-size:26px;line-height:1;padding:0 6px;color:#7A6B5E}
 .r{display:flex;font-size:14px;padding:5px 0;border-bottom:1px solid #F0E8D8}.r b{flex:0 0 120px;font-weight:400;color:#7A6B5E}
 footer{padding:16px;font-size:12px;color:#7A6B5E;line-height:1.5}
-</style></head><body>
+#gate{position:fixed;inset:0;background:#17120F;z-index:99;display:flex;align-items:center;justify-content:center;padding:20px}#gf{width:100%;max-width:320px;text-align:center;color:#F2EADF}.gt{font:400 26px 'Times New Roman',serif}.gs{font-size:13px;color:#BFB3A6;margin:6px 0 16px}#gp{width:100%;padding:12px;font-size:16px;border:1px solid #D9C9A8;border-radius:6px;text-align:center}#gf button{width:100%;margin-top:10px;padding:12px;border:0;border-radius:6px;background:#B8955A;color:#fff;font-size:16px;font-weight:700}#ge{color:#F4A29B;font-size:13px;margin-top:10px;min-height:16px}</style></head><body><div id="gate"><form id="gf"><div class="gt">Tara Maison</div><div class="gs">Nhập mật khẩu để tra cứu</div><input id="gp" type="password" autocomplete="off" placeholder="Mật khẩu"><button type="submit">Vào</button><div id="ge"></div></form></div>
 <header><h1>Tara Maison – Tra cứu căn hộ</h1><div class="sub">Cập nhật dữ liệu: 2026-12-03 · Không có giá bán</div></header>
 <div class="f"><input id="q" placeholder="Mã căn (vd 12A.10)" inputmode="search">
 <div class="chips" id="cl"></div><div class="chips" id="cs"></div>
@@ -50,4 +50,4 @@ if(x.mb){h+='<img src="'+x.mb+'" alt="Mặt bằng '+x.mau+'"><a class="btn" hre
 document.getElementById('box').innerHTML=h;document.getElementById('sheet').style.display='block'}
 function hide(){document.getElementById('sheet').style.display='none'}
 ['q'].forEach(function(id){document.getElementById(id).oninput=render});['tang','huong','kt','dt'].forEach(function(id){document.getElementById(id).onchange=render});render();
-</script></body></html>
+</script><script>(function(){var H='aee6b7380c063137ed9e3b7d7f96733ef1ce49c1dd83df66431e4c9b11be44a5',g=document.getElementById('gate');function ok(){g.style.display='none';document.documentElement.style.overflow=''}function sha(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('')})}try{if(localStorage.getItem('tm_ok')===H){ok();return}}catch(e){}document.documentElement.style.overflow='hidden';document.getElementById('gf').onsubmit=function(e){e.preventDefault();sha(document.getElementById('gp').value.trim()).then(function(h){if(h===H){try{localStorage.setItem('tm_ok',H)}catch(e){}ok()}else{document.getElementById('ge').textContent='Sai mật khẩu';document.getElementById('gp').value=''}})}})();</script></body></html>
